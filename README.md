@@ -2,7 +2,6 @@
 
 [![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&labelColor=7f1d1d&logo=html5&logoColor=white)](https://github.com/barriagada666-collab)
 
-
 Sitio web educativo de un solo archivo sobre la novela **_Matilda_**, de **Roald Dahl**: resumen de la obra, biografía del autor y cuestionario interactivo.
 
 ## Contenido
